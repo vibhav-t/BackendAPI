@@ -1,5 +1,8 @@
-﻿namespace BackendAPI.Billing;
+﻿using System.ComponentModel.DataAnnotations.Schema;
 
+namespace BackendAPI.Billing;
+
+[Table("billing")]
 public class Billing
 {
     public Guid Id { get; set; }

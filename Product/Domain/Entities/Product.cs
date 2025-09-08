@@ -1,5 +1,8 @@
-﻿namespace BackendAPI.Product;
+﻿using System.ComponentModel.DataAnnotations.Schema;
 
+namespace BackendAPI.Product;
+
+[Table("product")]
 public class Product
 {
     public Guid Id { get; set; }
